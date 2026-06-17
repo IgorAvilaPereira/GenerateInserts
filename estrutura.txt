@@ -1,0 +1,5 @@
+usuarios | id | INT
+usuarios | nome | VARCHAR
+usuarios | email | VARCHAR
+produtos | id | INT
+produtos | preco | DECIMAL
